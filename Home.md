@@ -1,1 +1,1 @@
-Welcome to the social-sdk wiki!
+[微信API](Wechat)
