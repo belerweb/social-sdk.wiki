@@ -1,1 +1,1 @@
-[微信API](Wechat)
+[微信API](微信API)
